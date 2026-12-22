@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thrilok AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-mark">✦</span> Thrilok AI</div>
+      <button class="new-chat" id="newChat">＋ New chat</button>
+      <div class="history-label">YOUR CHATS</div>
+      <div id="chatList" class="chat-list"></div>
+      <div class="sidebar-note">Online AI · Chats are separated by browser session</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuButton" aria-label="Toggle sidebar">☰</button>
+        <span class="top-title">AI Assistant</span>
+        <span class="local-pill"><span></span> ONLINE MODEL</span>
+      </header>
+
+      <section class="conversation" id="conversation">
+        <div class="welcome" id="welcome">
+          <div class="welcome-icon">✦</div>
+          <h1>What can I help with?</h1>
+          <p>Ask a question, learn something new, or explore an idea.</p>
+          <div class="suggestions">
+            <button class="suggestion">Explain Python lists simply</button>
+            <button class="suggestion">Give me a creative story idea</button>
+            <button class="suggestion">Help me understand physics</button>
+          </div>
+        </div>
+        <div class="messages" id="messages"></div>
+      </section>
+
+      <footer class="composer-area">
+        <form id="chatForm" class="composer">
+          <textarea id="messageInput" rows="1" placeholder="Message Thrilok AI..." aria-label="Message"></textarea>
+          <button type="submit" id="sendButton" aria-label="Send message">➤</button>
+        </form>
+        <p class="disclaimer">AI can make mistakes. Check important information.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="/script.js"></script>
+</body>
+</html>
